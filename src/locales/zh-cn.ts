@@ -1,0 +1,37 @@
+export default {
+  route: {
+    home: '首页',
+    dashboard: '首页',
+    personal: '个人中心',
+    system: '系统管理',
+    userManage: '用户管理',
+    roleManage: '角色管理',
+    profile: '个人资料',
+    logout: '退出登录',
+  },
+  common: {
+    user: '用户',
+  },
+  login: {
+    title: '欢迎登录',
+    subtitle: '欢迎使用管理系统',
+    username: '用户名',
+    password: '密码',
+    rememberMe: '记住我',
+    forgotPassword: '忘记密码',
+    loginBtn: '登录',
+    toRegister: '去注册',
+    toRegisterTip: '还没有账户？',
+    registerTitle: '注册',
+    registerBtn: '注册',
+    confirmPassword: '确认密码',
+    email: '邮箱',
+    agreeClause: '我已阅读并同意用户协议',
+    goLogin: '去登录',
+    forgotTitle: '重置密码',
+    resetBtn: '重置密码',
+    newPassword: '新密码',
+    confirmNewPassword: '确认新密码',
+    passwordHint: '字母开头，长度在6~18之间，包含字母、数字和特殊符号'
+  },
+}

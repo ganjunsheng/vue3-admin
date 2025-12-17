@@ -1,0 +1,37 @@
+export default {
+  route: {
+    home: 'Home',
+    dashboard: 'Dashboard',
+    personal: 'Personal',
+    system: 'System',
+    userManage: 'User Manage',
+    roleManage: 'Role Manage',
+    profile: 'Profile',
+    logout: 'Logout',
+  },
+  common: {
+    user: 'User',
+  },
+  login: {
+    title: 'Login',
+    subtitle: 'Welcome to Admin System',
+    username: 'Username',
+    password: 'Password',
+    rememberMe: 'Remember me',
+    forgotPassword: 'Forgot password',
+    loginBtn: 'Login',
+    toRegister: 'Register',
+    toRegisterTip: 'No account yet?',
+    registerTitle: 'Register',
+    registerBtn: 'Register',
+    confirmPassword: 'Confirm Password',
+    email: 'Email',
+    agreeClause: 'I agree to the Terms',
+    goLogin: 'Go Login',
+    forgotTitle: 'Reset Password',
+    resetBtn: 'Reset Password',
+    newPassword: 'New Password',
+    confirmNewPassword: 'Confirm New Password',
+    passwordHint: 'Start with a letter, length 6-18, include letters, numbers & symbols'
+  },
+}

@@ -89,6 +89,7 @@ pnpm build
 
 📋 目录结构
 
+```
 src/
 ├── api/           # API 请求封装（按业务模块划分）
 │   └── user.ts    # 用户相关接口示例
@@ -122,6 +123,7 @@ package.json      # 项目依赖和脚本配置
 tsconfig.json     # TypeScript 编译配置
 vite.config.ts     # Vite 核心配置
 README.md         # 项目说明文档（本文档）
+```
 
 🔧 核心配置
 

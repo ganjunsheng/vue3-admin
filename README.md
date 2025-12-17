@@ -39,51 +39,68 @@ Vue 3 + TypeScript + Vite Starter
 环境验证：
 
 # 验证 Node.js 版本
+```
 node -v
+```
 # 验证 npm 版本
+```
 npm -v
+```
 # 若使用 pnpm，需先全局安装
+```
 npm install -g pnpm
-
+```
 2. 克隆项目
-
+```
 git clone https://github.com/your-username/your-repo-name.git
 cd your-repo-name
-
+```
 3. 安装依赖
 
 # npm
+```
 npm install
-
+```
 # yarn
+```
 yarn install
-
+```
 # pnpm（推荐）
+```
 pnpm install
-
+```
 4. 启动开发服务器
 
 # npm
+```
 npm run dev
-
+```
 # yarn
+```
 yarn dev
-
+```
 # pnpm
+```
 pnpm dev
-
+```
 启动成功后，访问终端输出的本地地址（默认：http://127.0.0.1:5173）即可看到项目首页。
 
 5. 构建生产版本
 
 # npm
+```
 npm run build
+```
 
 # yarn
+```
 yarn build
+```
 
 # pnpm
+```
 pnpm build
+```
 
 构建产物会输出到dist 目录，可直接用于部署。
 
@@ -130,7 +147,7 @@ README.md         # 项目说明文档（本文档）
 1. Vite 配置（vite.config.ts）
 
 核心配置包括路径别名、开发服务器、构建配置等，示例如下：
-
+```
 import { defineConfig } from 'vite'
 import vue from '@vitejs/plugin-vue'
 import path from 'path'
@@ -169,25 +186,27 @@ export default defineConfig({
     }
   }
 })
-
+```
 2. 环境变量配置
 
 项目支持不同环境的变量配置，需在 .env.development（开发环境）和 .env.production（生产环境）中定义：
 
 # .env.development
+```
 VITE_API_BASE_URL=http://localhost:3000/api # 开发环境接口地址
 VITE_APP_TITLE=Vue3-TS-Vite-Starter (开发环境)
-
+```
 # .env.production
+```
 VITE_API_BASE_URL=https://api.your-domain.com/api # 生产环境接口地址
 VITE_APP_TITLE=Vue3-TS-Vite-Starter (生产环境)
-
+```
 在代码中通过 import.meta.env.VITE_XXX 访问环境变量（前缀 VITE_ 是 Vite 约定的，确保变量能被客户端访问）。
 
 3. TypeScript 配置（tsconfig.json）
 
 关键配置说明（确保 TypeScript 适配 Vue 3 开发）：
-
+```js
 {
   "compilerOptions": {
     "target": "ES2020", // 目标 ES 版本
@@ -206,7 +225,7 @@ VITE_APP_TITLE=Vue3-TS-Vite-Starter (生产环境)
   "include": ["src/**/*.ts", "src/**/*.d.ts", "src/**/*.vue"], // 需要编译的文件
   "references": [{ "path": "./tsconfig.node.json" }] // 关联 Node 环境的 TS 配置
 }
-
+```
 📖 开发规范
 
 1. 组件命名规范
@@ -220,7 +239,7 @@ VITE_APP_TITLE=Vue3-TS-Vite-Starter (生产环境)
 2. 组件编写规范
 
 使用 Vue 3 组合式 API + <script setup lang="ts"> 编写组件，示例如下：
-
+```vue
 <template>
   <div class="user-card" :class="{ 'is-active': isActive }">
     <h2>{{ user.name }}</h2>
@@ -264,7 +283,7 @@ const handleUpdateAge = () => {
   }
 }
 </style>
-
+```
 3. API 请求规范
 
 - API 接口按业务模块划分，放在 src/api 目录，如 user.ts、order.ts；
@@ -274,7 +293,7 @@ const handleUpdateAge = () => {
 - 接口返回类型需定义 TypeScript 接口，确保类型安全。
 
 示例（src/api/user.ts）：
-
+```
 import request from '@/utils/request'
 import type { User, LoginParams } from '@/types'
 
@@ -294,7 +313,7 @@ export const getUserInfo = (id: number) => {
     method: 'get'
   })
 }
-
+```
 4. 代码风格规范
 
 - 使用 ESLint + Prettier 统一代码风格，提交代码前需通过 lint 检查；
